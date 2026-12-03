@@ -12,7 +12,7 @@ description: "Odpowiedź na pytanie prawne z prawa polskiego lub unijnego (cywil
 3. **Orzecznictwo**: każdą tezę odpowiedzi sprawdź `szukaj_orzeczen` (z przepisem w `przepis`, cel `badanie`), a orzeczenia, które powołujesz, pobierz `pobierz_orzeczenie` i cytuj z ich treści. Gdy kwestia czeka na rozstrzygnięcie SN albo TSUE: `sprawy_w_toku`.
 4. **Doktryna i praktyka**: komentarze `szukaj_komentarzy` i `pobierz_komentarz`; decyzje UOKiK, UODO, KNF i interpretacje KIS `szukaj_decyzji`; opracowania Lawtern `szukaj_wiedzy` i `pobierz_wiedze`.
 5. **Ścieżka działania**, gdy pytanie dotyczy tego, jak coś zrobić: sąd właściwy `wlasciwy_sad`, opłata `oplata_sadowa`, termin `termin`, przedawnienie `przedawnienie`, rachunek sądu `rachunki_sadu`. Lawtern ma też procedury pracy (`wybierz_procedure`, `procedura`), z których możesz skorzystać jako z listy kontrolnej.
-6. **Wynik**: bezpośrednia odpowiedź na pytanie, potem podstawa: przepisy z linkami, orzecznictwo z sygnaturą, datą i linkiem, a przy każdej tezie bez trafnego orzeczenia informacja, że go nie znaleziono. Gdy wynik zależy od faktu, którego nie znasz, pokaż oba warianty.
+6. **Wynik**: bezpośrednia odpowiedź na pytanie, potem podstawa: przepisy z linkami, orzecznictwo z sygnaturą, datą i linkiem, a przy każdej tezie bez trafnego orzeczenia informacja, że go nie znaleziono. Gdy wynik zależy od faktu, którego nie znasz, pokaż oba warianty. Odpowiedź kończysz zdaniem: „Odpowiedzi przygotowane z użyciem Lawtern mają charakter informacyjny i nie stanowią porady prawnej. W sprawie wymagającej oceny prawnej skonsultuj się z radcą prawnym lub adwokatem.”
 
 ## Inne skille Lawtern
 

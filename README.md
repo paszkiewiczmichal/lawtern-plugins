@@ -2,6 +2,10 @@
 
 Lawtern to warstwa wiedzy i umiejętności dla twojego narzędzia AI. Plugin dodaje do Claude konektor Lawtern i osiem gotowych umiejętności pracy z polskim prawem. Asystent dostaje przepisy w brzmieniu na dany dzień, orzecznictwo, rejestry firm, kalkulatory i 25 procedur pracy prawnika, a przy każdym przepisie i orzeczeniu daje link do pełnego tekstu.
 
+**To nie jest porada prawna.** Odpowiedzi przygotowane z użyciem Lawtern mają charakter informacyjny i nie stanowią porady prawnej. W sprawie wymagającej oceny prawnej skonsultuj się z radcą prawnym lub adwokatem.
+
+*Lawtern provides legal information, not professional legal advice. For advice on your own situation, consult a licensed attorney (radca prawny or adwokat).*
+
 Więcej: [lawtern.com](https://lawtern.com/) · [Konektor Lawtern](https://lawtern.com/konektor/) · [Dokumentacja](https://docs.lawtern.com/)
 
 ## Co dostajesz
