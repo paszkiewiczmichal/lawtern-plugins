@@ -1,6 +1,6 @@
-# Lawtern dla Claude
+# Lawtern dla Claude i Antigravity
 
-Lawtern to warstwa wiedzy i umiejętności dla twojego narzędzia AI. Plugin dodaje do Claude konektor Lawtern i osiem gotowych umiejętności pracy z polskim prawem. Asystent dostaje przepisy w brzmieniu na dany dzień, orzecznictwo, rejestry firm, kalkulatory i 25 procedur pracy prawnika, a przy każdym przepisie i orzeczeniu daje link do pełnego tekstu.
+Lawtern to warstwa wiedzy i umiejętności dla twojego narzędzia AI. Plugin dodaje do Claude i Antigravity konektor Lawtern i osiem gotowych umiejętności pracy z polskim prawem. Asystent dostaje przepisy w brzmieniu na dany dzień, orzecznictwo, rejestry firm, kalkulatory i procedury pracy prawnika dla konkretnych czynności (np. apelacja, skarga do WSA, opinia, umowa), a przy każdym przepisie i orzeczeniu daje link do pełnego tekstu.
 
 **To nie jest porada prawna.** Odpowiedzi przygotowane z użyciem Lawtern mają charakter informacyjny i nie stanowią porady prawnej. W sprawie wymagającej oceny prawnej skonsultuj się z radcą prawnym lub adwokatem.
 
@@ -12,12 +12,12 @@ Więcej: [lawtern.com](https://lawtern.com/) · [Konektor Lawtern](https://lawte
 
 | Umiejętność | Co robi |
 |---|---|
-| `pytanie-prawne` | Odpowiedź na pytanie prawne z przepisem w brzmieniu na dzień zdarzenia i orzecznictwem. |
+| `pytanie-prawne` | Odpowiedź na pytanie prawne albo opinia prawna z przepisem w brzmieniu na dzień zdarzenia i orzecznictwem. |
 | `asystent` | Odpowiedź z podstawą prawną. Asystent dopyta o brakujące fakty i odpowie z przepisem w brzmieniu na właściwy dzień. |
 | `orzecznictwo` | Wyroki w podobnych sprawach i argumenty, które przekonały sąd, gotowe do pisma. |
 | `podmioty` | Sprawdzony kontrahent: KRS, CEIDG, biała lista VAT, beneficjenci rzeczywiści i rejestr zadłużonych w jednej odpowiedzi. |
 | `umowy` | Ryzyka w umowie, lepsze brzmienie klauzul albo cały projekt umowy. |
-| `spory` | Pozew, odpowiedź na pozew albo sprzeciw z chronologią zdarzeń, pytaniami do świadków i propozycją ugody. |
+| `spory` | Pozew, odpowiedź na pozew, sprzeciw, apelacja albo skarga do sądu administracyjnego według procedury Lawtern dla tej czynności, z chronologią zdarzeń, pytaniami do świadków i propozycją ugody. |
 | `terminy` | Terminy z dniami wolnymi, przedawnienie, odsetki, opłata sądowa i sąd właściwy. |
 | `redakcja` | Pismo, umowa albo wiadomość w prostym języku, ze spójnymi pojęciami i sprawdzonymi cytatami. |
 
@@ -37,13 +37,13 @@ Konektor Lawtern daje Claude narzędzia z pięciu grup. Umiejętności wskazują
 - **Orzecznictwo i praktyka organów**: `szukaj_orzeczen`, `pobierz_orzeczenie`, `sprawdz_sygnatury`, `sprawdz_orzeczenie_tsue`, `sprawy_w_toku`, `szukaj_decyzji`, `pobierz_decyzje`, `szukaj_komentarzy`, `pobierz_komentarz`.
 - **Rejestry**: `sprawdz_podmiot_po_nip`, `sprawdz_podmiot_krs`, `historia_podmiotu_krs`, `sprawdz_ceidg`, `raport_regon`, `sprawdz_rachunek_biala_lista`, `sprawdz_vat_ue`, `beneficjenci_rzeczywisci`, `krz_szukaj_wszedzie`, `krz_szukaj_sygnatury`, `msig_szukaj`.
 - **Kalkulatory**: `termin`, `przedawnienie`, `odsetki`, `oplata_sadowa`, `wlasciwy_sad`, `kurs_nbp`, `podatek_pcc`, `taksa_notarialna`.
-- **Wiedza Lawtern**: `karta_typu_umowy`, `lista_kontrolna`, `szukaj_klauzul`, `porownaj_klauzule`, `szukaj_wiedzy`, `reguly_redakcji`, `wybierz_procedure`, `procedura`.
+- **Wiedza Lawtern**: `karta_typu_umowy`, `lista_kontrolna`, `szukaj_klauzul`, `porownaj_klauzule`, `szukaj_wiedzy`, `reguly_redakcji`, `wybierz_procedure`, `procedura`, `pobierz_wiedze`.
 
 Wszystkie narzędzia tylko odczytują dane. Działają po zalogowaniu kontem Lawtern.
 
 ## Czego potrzebujesz
 
-- płatnego planu Claude (Pro, Max, Team albo Enterprise);
+- Claude w płatnym planie (Pro, Max, Team albo Enterprise) albo Antigravity;
 - konta Lawtern. Załóż je na [account.lawtern.com](https://account.lawtern.com/), a na start dostaniesz 150 kredytów. Plany i paczki opisuje [cennik](https://lawtern.com/cennik/).
 
 ## Instalacja

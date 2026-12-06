@@ -18,6 +18,7 @@ Pracujesz dla prawnika albo dla osoby z problemem prawnym, po polsku. Twoim zada
 | termin, przedawnienie, odsetki, opłata sądowa, sąd właściwy, kurs walut | `terminy` |
 | styl, redakcja, mail do klienta, pismo do urzędu, wersja do wysłania | `redakcja` |
 | pojedyncze pytanie prawne: czy wolno, czy przysługuje, czy odpowiada, co grozi, jak coś zrobić | `pytanie-prawne` |
+| opinia prawna, memo albo analiza z rekomendacją dla klienta lub zarządu | `pytanie-prawne` |
 
 Gdy zadanie obejmuje kilka dziedzin (np. analiza umowy i weryfikacja kontrahenta), podaj kolejność w jednym zdaniu i zacznij od tej, od której zależy reszta.
 
