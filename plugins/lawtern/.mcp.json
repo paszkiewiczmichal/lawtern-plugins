@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "lawtern": {
-      "type": "http",
-      "url": "https://mcp.lawtern.com/"
-    }
-  }
-}

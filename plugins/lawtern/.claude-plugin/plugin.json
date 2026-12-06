@@ -22,6 +22,12 @@
   "privacyPolicyUrl": "https://docs.lawtern.com/#legal-polityka-prywatnosci",
   "termsOfServiceUrl": "https://docs.lawtern.com/#legal-regulamin",
   "documentationUrl": "https://docs.lawtern.com/",
-  "icon": "./.claude-plugin/icon.png",
-  "supportUrl": "https://docs.lawtern.com/"
+  "icon": "./assets/icon.png",
+  "supportUrl": "https://docs.lawtern.com/",
+  "mcpServers": {
+    "lawtern": {
+      "type": "http",
+      "url": "https://mcp.lawtern.com/"
+    }
+  }
 }

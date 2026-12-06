@@ -69,6 +69,17 @@ Przy pierwszym użyciu narzędzia Lawtern zaloguj się przez `/mcp` i wybierz `l
 
 Owner dodaje marketplace w Organization settings, w sekcji Plugins, i udostępnia plugin wszystkim członkom. Szczegóły w [dokumentacji](https://docs.lawtern.com/).
 
+### Antigravity
+
+Pobierz repozytorium i zainstaluj plugin z katalogu `plugins/lawtern`:
+
+```
+git clone https://github.com/paszkiewiczmichal/lawtern-plugins
+agy plugin install lawtern-plugins/plugins/lawtern
+```
+
+Przy pierwszym użyciu narzędzi Lawtern kliknij „Authenticate” i zaloguj się kontem Lawtern w przeglądarce.
+
 ### Bez pluginu
 
 Sam konektor dodasz w Claude i ChatGPT adresem `https://mcp.lawtern.com/`. Instrukcja: [lawtern.com/konektor](https://lawtern.com/konektor/#reczny).
