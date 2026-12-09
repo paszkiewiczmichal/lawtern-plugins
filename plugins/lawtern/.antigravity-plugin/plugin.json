@@ -2,12 +2,22 @@
   "name": "lawtern",
   "displayName": "Lawtern",
   "version": "0.4.0",
-  "description": "Zweryfikowane źródła prawa polskiego i UE (przepisy, orzecznictwo, decyzje, rejestry, kalkulatory) przez konektor MCP Lawtern oraz pakiet skilli kancelaryjnych: research, weryfikacja podmiotów, analiza i redakcja umów. Odpowiedzi mają charakter informacyjny i nie stanowią porady prawnej.",
+  "description": "Prawo polskie i UE: przepisy na dzień zdarzenia, orzecznictwo, rejestry firm i kalkulatory z Lawtern oraz skille do umów, sporów i opinii prawnych.",
   "author": {
     "name": "Kancelaria Radcy Prawnego Michał Paszkiewicz",
     "url": "https://lawtern.com"
   },
   "homepage": "https://lawtern.com",
+  "license": "Apache-2.0",
+  "keywords": [
+    "legal",
+    "polish-law",
+    "eu-law",
+    "mcp",
+    "case-law",
+    "company-registers",
+    "contracts"
+  ],
   "repository": "https://github.com/paszkiewiczmichal/lawtern-plugins",
   "logo": "assets/icon.png",
   "suggestedPrompts": [
