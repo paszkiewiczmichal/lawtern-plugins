@@ -1,6 +1,6 @@
-# Lawtern dla Claude i Antigravity
+# Lawtern dla Claude
 
-Lawtern to warstwa wiedzy i umiejętności dla twojego narzędzia AI. Plugin dodaje do Claude i Antigravity konektor Lawtern i osiem gotowych umiejętności pracy z polskim prawem. Asystent dostaje przepisy w brzmieniu na dany dzień, orzecznictwo, rejestry firm, kalkulatory i procedury pracy prawnika dla konkretnych czynności (np. apelacja, skarga do WSA, opinia, umowa), a przy każdym przepisie i orzeczeniu daje link do pełnego tekstu.
+Lawtern to warstwa wiedzy i umiejętności dla twojego narzędzia AI. Plugin dodaje do Claude konektor Lawtern i osiem gotowych umiejętności pracy z polskim prawem. Asystent dostaje przepisy w brzmieniu na dany dzień, orzecznictwo, rejestry firm, kalkulatory i procedury pracy prawnika dla konkretnych czynności (np. apelacja, skarga do WSA, opinia, umowa), a przy każdym przepisie i orzeczeniu daje link do pełnego tekstu.
 
 **To nie jest porada prawna.** Odpowiedzi przygotowane z użyciem Lawtern mają charakter informacyjny i nie stanowią porady prawnej. W sprawie wymagającej oceny prawnej skonsultuj się z radcą prawnym lub adwokatem.
 
@@ -43,7 +43,7 @@ Wszystkie narzędzia tylko odczytują dane. Działają po zalogowaniu kontem Law
 
 ## Czego potrzebujesz
 
-- Claude w płatnym planie (Pro, Max, Team albo Enterprise) albo Antigravity;
+- Claude w płatnym planie (Pro, Max, Team albo Enterprise);
 - konta Lawtern. Załóż je na [account.lawtern.com](https://account.lawtern.com/), a na start dostaniesz 150 kredytów. Plany i paczki opisuje [cennik](https://lawtern.com/cennik/).
 
 ## Instalacja
@@ -68,17 +68,6 @@ Przy pierwszym użyciu narzędzia Lawtern zaloguj się przez `/mcp` i wybierz `l
 ### Cała organizacja (Team i Enterprise)
 
 Owner dodaje marketplace w Organization settings, w sekcji Plugins, i udostępnia plugin wszystkim członkom. Szczegóły w [dokumentacji](https://docs.lawtern.com/).
-
-### Antigravity
-
-Pobierz repozytorium i zainstaluj plugin z katalogu `plugins/lawtern`:
-
-```
-git clone https://github.com/paszkiewiczmichal/lawtern-plugins
-agy plugin install lawtern-plugins/plugins/lawtern
-```
-
-Przy pierwszym użyciu narzędzi Lawtern kliknij „Authenticate” i zaloguj się kontem Lawtern w przeglądarce.
 
 ### Bez pluginu
 
